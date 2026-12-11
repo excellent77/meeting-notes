@@ -1,3 +1,11 @@
+# Copyright (C) 2026 MeetingMinutes contributors
+# Copyright (C) 2026 excellent77
+# Derived from MeetingMinutes (https://github.com/mtmatt/MeetingMinutes),
+# worker/mm_worker/pipeline.py (run_job) (main branch, December 2026).
+# Modified by excellent77, 2026-12: a single local function with no job queue,
+#   playback files or server reporting; added transcript rendering.
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 """Recording -> speaker-labelled transcript (from MeetingMinutes pipeline.py run_job).
 
     decode -> diarization -> voice fingerprints -> segment planning -> batched ASR -> text

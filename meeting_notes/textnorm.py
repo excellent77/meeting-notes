@@ -1,3 +1,8 @@
+# Copyright (C) 2026 MeetingMinutes contributors
+# Copied unchanged from MeetingMinutes (https://github.com/mtmatt/MeetingMinutes),
+# worker/mm_worker/textnorm.py (main branch, December 2026).
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 """Post-processing of ASR text: Chinese script conversion and cleanup."""
 
 from __future__ import annotations

@@ -1,3 +1,11 @@
+# Copyright (C) 2026 MeetingMinutes contributors
+# Copyright (C) 2026 excellent77
+# Derived from MeetingMinutes (https://github.com/mtmatt/MeetingMinutes),
+# backend/src/services/templates.ts and summarizer.ts (prompts) (main branch, December 2026).
+# Modified by excellent77, 2026-12: prompts reused;
+#   added the Ollama client, output-language choice and context check.
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 """Meeting notes from the transcript, written by a local Ollama model.
 
 The prompt is MeetingMinutes' "Meeting minutes" template and system prompt

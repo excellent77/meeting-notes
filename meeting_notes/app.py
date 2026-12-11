@@ -1,3 +1,6 @@
+# Copyright (C) 2026 excellent77
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 """Gradio app: upload a recording -> speakers + transcript -> rename speakers -> meeting notes."""
 
 from __future__ import annotations
@@ -228,6 +231,13 @@ def build() -> gr.Blocks:
                 forget_name = gr.Textbox(label="Forget a person (name)")
                 forget = gr.Button("Forget")
                 refresh = gr.Button("Refresh")
+
+        gr.Markdown(
+            f"<small>Meeting Notes · Copyright © 2026 excellent77 and MeetingMinutes contributors · "
+            f"Free software under the [GNU AGPL v3 or later](https://www.gnu.org/licenses/agpl-3.0.html), "
+            f"with ABSOLUTELY NO WARRANTY · [Source code]({S.source_url}) · "
+            f"Based on [MeetingMinutes](https://github.com/mtmatt/MeetingMinutes)</small>"
+        )
 
         go.click(on_transcribe, [audio_in, title, n, lo, hi, language, glossary], [state, status, speakers, transcript, files, notes_out])
         apply.click(on_apply, [state, speakers, remember], [state, apply_msg, speakers, transcript, files, profiles])

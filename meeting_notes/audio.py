@@ -1,3 +1,11 @@
+# Copyright (C) 2026 MeetingMinutes contributors
+# Copyright (C) 2026 excellent77
+# Derived from MeetingMinutes (https://github.com/mtmatt/MeetingMinutes),
+# worker/mm_worker/audio.py (main branch, December 2026).
+# Modified by excellent77, 2026-12: kept only decoding to 16 kHz mono;
+#   removed probing, playback renditions, peaks and size limits.
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 """Decode any audio/video file to 16 kHz mono float32 with ffmpeg (from MeetingMinutes audio.py).
 
 No system ffmpeg is needed: the static binary from the imageio-ffmpeg wheel is

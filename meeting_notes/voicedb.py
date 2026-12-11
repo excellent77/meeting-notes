@@ -1,3 +1,11 @@
+# Copyright (C) 2026 MeetingMinutes contributors
+# Copyright (C) 2026 excellent77
+# Derived from MeetingMinutes (https://github.com/mtmatt/MeetingMinutes),
+# backend/src/services/voices.ts (identifySpeakers, score) (main branch, December 2026).
+# Modified by excellent77, 2026-12: translated from TypeScript
+#   to Python; profiles stored in a JSON file instead of SQLite.
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 """Remember voices across meetings: a JSON file of named people and their fingerprints.
 
 A Python port of MeetingMinutes' backend/src/services/voices.ts (identifySpeakers):

@@ -1,3 +1,11 @@
+# Copyright (C) 2026 MeetingMinutes contributors
+# Copyright (C) 2026 excellent77
+# Derived from MeetingMinutes (https://github.com/mtmatt/MeetingMinutes),
+# worker/mm_worker/asr.py (main branch, December 2026).
+# Modified by excellent77, 2026-12: transformers backend only (vLLM removed),
+#   progress callback simplified.
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 """Speech recognition with Qwen3-ASR (from MeetingMinutes asr.py, transformers backend only)."""
 
 from __future__ import annotations

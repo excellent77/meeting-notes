@@ -1,3 +1,10 @@
+# Copyright (C) 2026 MeetingMinutes contributors
+# Copyright (C) 2026 excellent77
+# Derived from MeetingMinutes (https://github.com/mtmatt/MeetingMinutes),
+# worker/mm_worker/diarize.py (main branch, December 2026).
+# Modified by excellent77, 2026-12: docstrings and comments only.
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 """Speaker diarization with pyannote.audio community-1 (from MeetingMinutes diarize.py).
 
 run()   -> [(start, end, "SPEAKER_00"), ...]  who speaks when

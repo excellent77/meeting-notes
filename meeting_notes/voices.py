@@ -1,3 +1,8 @@
+# Copyright (C) 2026 MeetingMinutes contributors
+# Copied unchanged from MeetingMinutes (https://github.com/mtmatt/MeetingMinutes),
+# worker/mm_worker/voices.py (main branch, December 2026).
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 """Voice fingerprints: one speaker embedding per speaker of a meeting.
 
 The backend compares them with the voices people have named before, so a

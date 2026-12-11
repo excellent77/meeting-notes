@@ -3,6 +3,9 @@ name = "meeting-notes"
 version = "0.1.0"
 description = "Upload a recording, get a speaker-labelled transcript and meeting notes (Gradio). Core pipeline extracted from MeetingMinutes."
 license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{ name = "excellent77" }]
+readme = "README.md"
 requires-python = ">=3.10,<3.13"
 dependencies = [
   "numpy>=1.26",
@@ -15,6 +18,10 @@ dependencies = [
   "pyannote.audio>=4.0.1,<5",
 ]
 
+[project.urls]
+Source = "https://github.com/excellent77/meeting-notes"
+Upstream = "https://github.com/mtmatt/MeetingMinutes"
+
 [project.scripts]
 meeting-notes = "meeting_notes.app:main"
 
@@ -22,7 +29,7 @@ meeting-notes = "meeting_notes.app:main"
 dev = ["pytest>=8"]
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]

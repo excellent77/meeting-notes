@@ -1,3 +1,6 @@
+# Copyright (C) 2026 excellent77
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 """Settings, all from environment variables (a .env file next to the project is read too)."""
 
 from __future__ import annotations
@@ -44,6 +47,7 @@ class Settings:
     voice_match: float
     voice_suggest: float
     voice_min_speech_sec: float
+    source_url: str
 
 
 def load() -> Settings:
@@ -65,4 +69,7 @@ def load() -> Settings:
         voice_match=_float("VOICE_MATCH_THRESHOLD", 0.6),
         voice_suggest=_float("VOICE_SUGGEST_THRESHOLD", 0.45),
         voice_min_speech_sec=_float("VOICE_MIN_SPEECH_SEC", 5.0),
+        # AGPL section 13: people using a modified copy over a network must be offered its source.
+        # If you change the code and let others use it, point this at your own copy.
+        source_url=os.environ.get("SOURCE_URL", "https://github.com/excellent77/meeting-notes"),
     )

@@ -1,3 +1,8 @@
+# Copyright (C) 2026 MeetingMinutes contributors
+# Copied unchanged from MeetingMinutes (https://github.com/mtmatt/MeetingMinutes),
+# worker/mm_worker/segmenter.py (main branch, December 2026).
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 """Turn diarization output (or raw audio energy) into ASR-sized segments.
 
 Everything here is pure numpy so it can be unit-tested without a GPU.

@@ -1,3 +1,6 @@
+# Copyright (C) 2026 excellent77
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
 """Unit tests for the pure parts: segment planning, fingerprints, voice matching, rendering, notes prompt."""
 
 import json
